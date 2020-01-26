@@ -1,1 +1,0 @@
-![er diagram](https://raw.githubusercontent.com/mimoni/TestGuru/master/app/assets/images/er_diagram.png)
